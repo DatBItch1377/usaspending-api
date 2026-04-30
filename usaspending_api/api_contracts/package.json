@@ -15,10 +15,10 @@
   "dependencies": {
     "aglio": "^2.3.0",
     "drafter": "^1.2.0",
-    "drakov": "^1.0.4",
-    "dredd": "^11.2.19",
+    "drakov": "^2.0.1",
+    "dredd": "^12.0.7",
     "fs-extra": "^6.0.0",
-    "micromatch": "^3.1.10",
+    "micromatch": "^4.0.0",
     "node-glob": "^1.2.0"
   }
 }
